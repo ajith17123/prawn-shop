@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Paradise</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<Style>
+
+/* General Section */
+
+body {
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #001a2d, #004e92, #000428);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    color: white;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* NavBar Section */
+
+.nav-sec .navbar .container-fluid {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 0 auto;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+.nav-sec .navbar-brand {
+    margin-left: 15px;
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00d2ff, #ffffff, #00d2ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 2px;
+}
+.nav-sec .navbar-brand:hover {
+    transform: scale(1.1);
+}
+.nav-sec .nav-link {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-right: 15px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-sec .nav-link:hover {
+    color: #00d2ff;
+    transform: scale(1.1);
+}
+
+/* Hero Section */
+
+.hero-sec .container {
+    background: linear-gradient(125deg, rgba(0, 26, 45, 0.8), rgba(255, 255, 255, 0.2)), 
+                url(Assets/Images/Heroprawn2.jpg.jpg);
+    margin-top: 90px;
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    width: 100%;        
+    padding: 20px;   
+    border-radius: 30px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.hero-sec .hero-content {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.hero-sec .hero-content .hero-subtitle {
+    color: #00d2ff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.hero-sec .hero-content .hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-sec .hero-content .hero-title span {
+    background: linear-gradient(135deg, #00d2ff, #ffffff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.hero-sec .hero-content .hero-para {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+.hero-sec .btn-hero {
+    display: inline-block;
+    padding: 12px 40px;
+    background: linear-gradient(135deg, #00d2ff, #004e92);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.4s;
+    border: 2px solid transparent;
+    border-radius: 5px;
+}
+.hero-sec .btn-hero:hover {
+    background: #004e92;
+    border-color: #00d2ff;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Feature Section */
+
+.features-sec {
+    padding: 80px;
+    background: transparent;
+}
+.features-sec .feature-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    transition: 0.4s;
+    height: 100%;
+    padding: 40px 25px;
+}
+.features-sec .feature-card:hover {
+    transform: translateY(-10px);
+}
+.features-sec .feature-card i {
+    font-size: 3rem;
+    color: #00d2ff;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+.feature-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+.feature-card p {
+    font-size: 0.95rem;
+    color: #b0b0b0;
+}
+
+/* Product Section */
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+.section-title span {
+    color: #00d2ff;
+}
+.product-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.product-card .img-box {
+    height: 200px;
+    overflow: hidden;
+}
+.product-card .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.product-card:hover .img-box img {
+    transform: scale(1.1);
+}
+.product-info {
+    padding: 20px;
+}
+.product-info h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.product-info p {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+}
+.product-info .price {
+    color: #00d2ff;
+    font-weight: 800;
+}
+.btn-cart {
+    display: block;
+    padding: 10px;
+    background: #00d2ff;
+    color: #001a2d;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.btn-cart:hover {
+    background: #ffffff;
+    color: #001a2d;
+}
+
+/* Footer Section */
+
+.footer-sec {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    margin-top: 50px;
+}
+.footer-brand {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.footer-brand span {
+    color: #00d2ff;
+}
+.footer-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #00d2ff;
+}
+.footer-text, .footer-info, .footer-links li a, .copyright {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+.footer-links li {
+    margin-bottom: 10px;
+}
+.footer-links li a:hover {
+    color: #00d2ff;
+}
+.social-links a {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    color: #00d2ff;
+}
+.footer-form .form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+.btn-footer {
+    background: #00d2ff;
+    color: #001a2d;
+    border: none;
+    padding: 8px;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.btn-footer:hover {
+    background: #ffffff;
+}
+.copyright {
+    font-size: 0.85rem;
+}
+
+</Style>    
+
+</head>
+<body>
+
+    <!-- Nav Bar Section -->
+
+    <section class="nav-sec">
+       <nav class="navbar navbar-expand-lg navbar-dark fixed-top" data-aos="fade-down">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Ocean Paradise</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><i class="bi bi-house-door-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About-Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html#cont">Contact Us<i class="bi bi-telephone"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html"><i class="bi bi-person"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="bi bi-cart"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </section>
+
+    <!-- Hero Section -->
+
+    <section class="hero-sec py-5">
+        <div class="container">
+             <div class="hero-content">
+                  <h6 class="hero-subtitle" data-aos="fade-right" data-aos-delay="300">Premium Quality Seafood</h6>
+                  <h1 class="hero-title" data-aos="fade-right" data-aos-delay="500">Experience the Taste of <br><span>Ocean Paradise</span></h1>
+                  <p class="hero-para" data-aos="fade-right" data-aos-delay="700">Freshly caught, sustainably sourced, and delivered straight to your door. <br> Discover the finest prawns and seafood from the deep blue.</p>
+             </div>
+
+             <div class="hero-button" data-aos="zoom-in" data-aos-delay="900">
+                 <a href="product.html" class="btn-hero">Shop Now</a>
+             </div>
+ 
+            </div>
+    </section>
+
+    <!-- Feature Section -->
+
+    <section class="features-sec py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card" data-aos="zoom-in-up">
+                    <i class="bi bi-water"></i>
+                    <h3>Always Fresh</h3>
+                    <p>Directly from the ocean to your kitchen within hours. We ensure the highest freshness standards.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card">
+                    <i class="bi bi-shield-check"></i>
+                    <h3>Quality Tested</h3>
+                    <p>Each prawn is hand-picked and quality-checked for size, texture, and taste.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card">
+                    <i class="bi bi-truck"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Free and fast cold-chain delivery to keep the prawns fresh and chilled until they reach you.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Product Section -->
+
+<section class="product-preview py-5">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" data-aos="fade-down">Our Premium <span>Varieties</span></h2>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="100">
+                <div class="product-card">
+                    <div class="img-box">
+                        <img src="Assets/Images/Tiger Prawn.jpg" alt="Tiger Prawns" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h4>Tiger Prawns</h4>
+                        <p>Large & Juicy</p>
+                        <h5 class="price">₹850 / kg</h5>
+                        <a href="cart.html" class="btn-cart"><i class="bi bi-cart-plus"></i> Add</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="200">
+                <div class="product-card">
+                    <div class="img-box">
+                        <img src="Assets/Images/White Prawn.jpg" alt="White Prawns" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h4>White Prawns</h4>
+                        <p>Sweet & Tender</p>
+                        <h5 class="price">₹600 / kg</h5>
+                        <a href="cart.html" class="btn-cart"><i class="bi bi-cart-plus"></i> Add</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="400">
+                <div class="product-card">
+                    <div class="img-box">
+                        <img src="Assets/Images/Lobster.jpg" alt="Lobster" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h4>Fresh Lobster</h4>
+                        <p>Ocean's King</p>
+                        <h5 class="price">₹2500 / kg</h5>
+                        <a href="cart.html" class="btn-cart"><i class="bi bi-cart-plus"></i> Add</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+
+<footer class="footer-sec pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h2 class="footer-brand">Ocean <span>Paradise</span></h2>
+                <p class="footer-text">The finest seafood delivered fresh from the ocean. Quality you can trust, taste you will love.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Links</h5>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Contact Us</h5>
+                <p class="footer-info"><i class="bi bi-geo-alt-fill me-2"></i> 123 Ocean Way, Coastal City</p>
+                <p class="footer-info"><i class="bi bi-telephone-fill me-2"></i> +91 98765 43210</p>
+                <p class="footer-info"><i class="bi bi-envelope-fill me-2"></i> support@oceanp.com</p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Newsletter</h5>
+                <p class="footer-text">Subscribe for fresh deals!</p>
+                <form class="footer-form">
+                    <input type="email" placeholder="Your Email" class="form-control mb-2">
+                    <button type="submit" class="btn-footer w-100">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <hr class="my-4" style="background-color: rgba(255,255,255,0.1);">
+        
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="copyright">© 2026 Ocean Paradise. Designed with ❤️ by *M.Ajith</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Script Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+       AOS.init(
+        {
+            duration: 1200,
+            once: false,
+            easing: 'ease-in-out',
+            mirror: true,
+        }
+       );
+    </script>
+    
+</body>
+</html>

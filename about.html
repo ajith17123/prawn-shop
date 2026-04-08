@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Paradise</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<Style>
+
+/* General Section */
+
+body {
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #001a2d, #004e92, #000428);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    color: white;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* NavBar Section */
+
+.nav-sec .navbar .container-fluid {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 0 auto;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+.nav-sec .navbar-brand {
+    margin-left: 15px;
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00d2ff, #ffffff, #00d2ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 2px;
+}
+.nav-sec .navbar-brand:hover {
+    transform: scale(1.1);
+}
+.nav-sec .nav-link {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-right: 15px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-sec .nav-link:hover {
+    color: #00d2ff;
+    transform: scale(1.1);
+}
+
+
+/* Footer Section */
+
+.footer-sec {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    margin-top: 50px;
+}
+.footer-brand {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.footer-brand span {
+    color: #00d2ff;
+}
+.footer-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #00d2ff;
+}
+.footer-text, .footer-info, .footer-links li a, .copyright {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+.footer-links li {
+    margin-bottom: 10px;
+}
+.footer-links li a:hover {
+    color: #00d2ff;
+}
+.social-links a {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    color: #00d2ff;
+}
+.footer-form .form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+.btn-footer {
+    background: #00d2ff;
+    color: #001a2d;
+    border: none;
+    padding: 8px;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.btn-footer:hover{
+   background: #ffffff;
+}
+.copyright {
+    font-size: 0.85rem;
+}
+
+/* About Section */
+
+.about-sec .about-para {
+    max-width: 900px;
+    font-size: 1.1rem;
+    color: #b0b0b0;
+    line-height: 1.8;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+/* Gallery Section */
+
+.gal-sec .media-card {
+    height: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.4s ease-in-out;
+}
+.gal-sec .media-card:hover {
+    transform: scale(1.03);
+}
+.gal-sec .media-card img, 
+.gal-sec .media-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contact Section */
+
+.btn-submit {
+    background: linear-gradient(135deg, #00d2ff, #004e92);
+    color: white;
+    font-weight: 700;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.btn-submit:hover {
+    transform: scale(1.02);
+}
+
+
+
+
+</Style>    
+
+</head>
+<body>
+
+    <!-- Nav Bar Section -->
+
+    <section class="nav-sec">
+       <nav class="navbar navbar-expand-lg navbar-dark" data-aos="fade-down">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Ocean Paradise</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><i class="bi bi-house-door-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About-Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html#cont">Contact Us<i class="bi bi-telephone"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html"><i class="bi bi-person"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="bi bi-cart"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about-sec py-5" data-aos="fade-up">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">Who <span>We Are</span></h2>
+        <p class="about-para mx-auto">
+            Welcome to Ocean Paradise, where the deep blue meets your doorstep. Our journey started with a simple passion for the ocean's finest treasures and a commitment to bring them to you in their purest form. We specialize in sourcing premium quality prawns, lobsters, and exotic seafood directly from sustainable coastal waters. Every product undergoes a rigorous quality check to ensure it meets our "Freshness First" promise. Our team of ocean enthusiasts works tirelessly to maintain a seamless cold-chain delivery system, preserving the natural taste and nutrients of the sea. We don't just sell seafood; we deliver an experience of the ocean's paradise. Whether you are a home cook or a professional chef, our mission is to be your trusted partner for the freshest catch. Join us in celebrating the bounty of the sea, delivered with care, integrity, and love for the environment.
+        </p>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+
+<section class="gal-sec py-5">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" data-aos="zoom-in">Gallery <span>Section</span></h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6 col-12" data-aos="flip-left">
+                <div class="media-card">
+                    <img src="Assets/Images/About1.jpg" alt="Seafood Image">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12" data-aos="flip-left" data-aos-delay="200">
+                <div class="media-card">
+                    <video autoplay muted loop controls>
+                        <source src="Assets/Videos/Cooking.mp4.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12" data-aos="flip-left" data-aos-delay="400">
+                <div class="media-card">
+                    <img src="Assets/Images/About2.jpg" alt="Ocean View">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+
+<section class="cont-sec py-5" id="cont">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" data-aos="fade-down">Get In <span>Touch</span></h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8 col-12">
+                <div class="contact-form-box" data-aos="zoom-in">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+
+<footer class="footer-sec pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h2 class="footer-brand">Ocean <span>Paradise</span></h2>
+                <p class="footer-text">The finest seafood delivered fresh from the ocean. Quality you can trust, taste you will love.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Links</h5>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Contact Us</h5>
+                <p class="footer-info"><i class="bi bi-geo-alt-fill me-2"></i> 123 Ocean Way, Coastal City</p>
+                <p class="footer-info"><i class="bi bi-telephone-fill me-2"></i> +91 98765 43210</p>
+                <p class="footer-info"><i class="bi bi-envelope-fill me-2"></i> support@oceanp.com</p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Newsletter</h5>
+                <p class="footer-text">Subscribe for fresh deals!</p>
+                <form class="footer-form">
+                    <input type="email" placeholder="Your Email" class="form-control mb-2">
+                    <button type="submit" class="btn-footer w-100">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <hr class="my-4" style="background-color: rgba(255,255,255,0.1);">
+        
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="copyright">© 2026 Ocean Paradise. Designed with ❤️ by *M.Ajith</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Script Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+       AOS.init(
+        {
+            duration: 1200,
+            once: false,
+            easing: 'ease-in-out',
+            mirror: true,
+        }
+       );
+    </script>
+    
+</body>
+</html>
